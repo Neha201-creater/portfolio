@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI/ML Engineer Portfolio | Your Name</title>
+    <meta name="description" content="Professional portfolio of an AI/ML Engineer specializing in Deep Learning, NLP, Generative AI, and MLOps.">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @layer utilities {
+            .glass {
+                background: rgba(15, 23, 42, 0.65);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.05);
+            }
+            .text-gradient {
+                background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+        }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-blue-500/30 dark">
+
+    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 z-50 transition-all duration-100" style="width: 0%"></div>
+
+    <header class="fixed top-0 left-0 right-0 z-40 glass m-4 rounded-2xl transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold tracking-tight text-gradient">AI/ML.Core</a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-white transition">About</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#projects" class="hover:text-white transition">Projects</a>
+                <a href="#experience" class="hover:text-white transition">Experience</a>
+                <a href="#credentials" class="hover:text-white transition">Credentials</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="#contact" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-sm font-medium transition text-white shadow-lg shadow-blue-500/20">Hire Me</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-6 pt-2 flex flex-col space-y-4 text-slate-300 border-t border-slate-800 mt-2">
+            <a href="#about" class="hover:text-white transition">About</a>
+            <a href="#skills" class="hover:text-white transition">Skills</a>
+            <a href="#projects" class="hover:text-white transition">Projects</a>
+            <a href="#experience" class="hover:text-white transition">Experience</a>
+            <a href="#credentials" class="hover:text-white transition">Credentials</a>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 translate-x-1/2 translate-y-1/2 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-6 text-center z-10">
+            <div class="inline-flex items-center space-x-2 px-3 py-1.5 rounded-full glass border border-slate-800 text-xs text-slate-400 mb-6 shadow-sm">
+                <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                <span>Open to core AI/ML opportunities</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6">
+                Engineering Intelligent Systems with <span class="text-gradient">Generative AI</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-400 max-w-3xl mx-auto mb-10 leading-relaxed">
+                Specialized AI/ML Engineer designing and deploying robust deep learning models, natural language architectures, and highly scalable pipeline deployments.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-medium transition shadow-lg shadow-blue-500/20 flex items-center justify-center space-x-2">
+                    <span>View Architecture Portfolio</span>
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+                
+                <a href="resume.pdf" download="Your_Name_Resume.pdf" class="w-full sm:w-auto px-6 py-3.5 rounded-xl glass hover:bg-slate-800/80 text-slate-300 hover:text-white font-medium transition flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <span>Download CV / Resume</span>
+                </a>
+                </div>
+
+            <div class="flex justify-center items-center space-x-6 mt-16 text-xl text-slate-500">
+                <a href="#" class="hover:text-blue-400 transition"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="hover:text-pink-400 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="hover:text-blue-300 transition"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 border-t border-slate-900 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold tracking-tight mb-6">Fusing Math, Algorithms & Production Systems</h2>
+                    <p class="text-slate-400 mb-6 leading-relaxed">
+                        I am an artificial intelligence engineer committed to bridging the gap between theoretical machine learning research and enterprise-ready pipelines. My approach focuses heavily on optimization, compute efficiency, and robust framework scaling.
+                    </p>
+                    <p class="text-slate-400 mb-8 leading-relaxed">
+                        From fine-tuning multi-billion parameter LLMs to writing custom model training extensions and building lightning-fast microservices using modern backend layers, I enjoy solving architectural bottlenecks.
+                    </p>
+                    
+                    <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-900">
+                        <div>
+                            <div class="text-3xl font-extrabold text-white">15+</div>
+                            <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Models Shipped</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-white">99.4%</div>
+                            <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Pipeline Uptime</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-extrabold text-white">40%</div>
+                            <div class="text-xs text-slate-500 mt-1 uppercase tracking-wider">Latency Redux</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative flex justify-center">
+                    <div class="w-full max-w-md aspect-square rounded-3xl glass p-4 relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-blue-600/10 to-purple-600/10 group-hover:opacity-100 transition duration-500"></div>
+                        <div class="w-full h-full rounded-2xl bg-slate-900 flex flex-col items-center justify-center p-6 border border-slate-800 text-center space-y-4">
+                            <i class="fa-solid fa-brain text-4xl text-blue-500/80"></i>
+                            
+                            <img src="image_1.png" alt="AI Interface" class="w-24 h-24 rounded-full border-4 border-blue-600/20 shadow-lg shadow-blue-500/10 mb-4">
+
+                            <span class="text-sm font-mono text-blue-400 mb-1">System Initialized</span>
+                            <span class="text-xs text-slate-500 font-mono">Core Environment: Python 3.11 / PyTorch</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold tracking-tight mb-4">The Technical Ecosystem</h2>
+                <p class="text-slate-400">Granular skill distribution mapping my expertise across computational design, deep modeling layers, and orchestration toolchains.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 rounded-xl bg-blue-500/10 text-blue-400 text-lg"><i class="fa-solid fa-layer-group"></i></div>
+                        <h3 class="font-bold text-lg">Modeling & Core AI</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Deep Learning (PyTorch)</span><span class="text-slate-500">95%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-blue-500 h-1.5 rounded-full" style="width: 95%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Natural Language Processing (NLP)</span><span class="text-slate-500">90%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-blue-500 h-1.5 rounded-full" style="width: 90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Computer Vision (CV)</span><span class="text-slate-500">85%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-blue-500 h-1.5 rounded-full" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 rounded-xl bg-purple-500/10 text-purple-400 text-lg"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3 class="font-bold text-lg">Generative Frontiers</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">LLM Fine-Tuning & RAG</span><span class="text-slate-500">92%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-purple-500 h-1.5 rounded-full" style="width: 92%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Diffusion Architectures</span><span class="text-slate-500">80%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-purple-500 h-1.5 rounded-full" style="width: 80%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Vector Databases (Pinecone/Milvus)</span><span class="text-slate-500">88%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-purple-500 h-1.5 rounded-full" style="width: 88%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass p-6 rounded-2xl border border-slate-800">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="p-2.5 rounded-xl bg-pink-500/10 text-pink-400 text-lg"><i class="fa-solid fa-server"></i></div>
+                        <h3 class="font-bold text-lg">Backend & MLOps</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">FastAPI & Python Services</span><span class="text-slate-500">90%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-pink-500 h-1.5 rounded-full" style="width: 90%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">Docker Containment</span><span class="text-slate-500">85%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-pink-500 h-1.5 rounded-full" style="width: 85%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-xs font-medium mb-1.5"><span class="text-slate-300">SQL & Relational Storage</span><span class="text-slate-500">85%</span></div>
+                            <div class="w-full bg-slate-900 h-1.5 rounded-full"><div class="bg-pink-500 h-1.5 rounded-full" style="width: 85%"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 border-t border-slate-900 bg-slate-950/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <h2 class="text-3xl font-bold tracking-tight mb-4">Production Artifacts & Projects</h2>
+                    <p class="text-slate-400">Curated showcase of foundational engines, web applications, and model architectures.</p>
+                </div>
+                
+                <div class="flex flex-wrap gap-2 text-xs font-medium bg-slate-900/60 p-1.5 rounded-xl border border-slate-800/80 self-start">
+                    <button onclick="filterProjects('all')" class="project-tab px-4 py-2 rounded-lg bg-blue-600 text-white transition cursor-pointer">All</button>
+                    <button onclick="filterProjects('genai')" class="project-tab px-4 py-2 rounded-lg text-slate-400 hover:text-white transition cursor-pointer">Generative AI</button>
+                    <button onclick="filterProjects('cv-nlp')" class="project-tab px-4 py-2 rounded-lg text-slate-400 hover:text-white transition cursor-pointer">CV & NLP</button>
+                    <button onclick="filterProjects('mlops')" class="project-tab px-4 py-2 rounded-lg text-slate-400 hover:text-white transition cursor-pointer">MLOps/Backend</button>
+                </div>
+            </div>
+
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-card glass rounded-2xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-1" data-category="genai">
+                    <div class="h-48 bg-slate-900 flex items-center justify-center border-b border-slate-800/80 relative">
+                        <i class="fa-solid fa-robot text-5xl text-blue-500/30 group-hover:scale-110 transition duration-300"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-mono text-blue-400 mb-2">Generative AI</div>
+                        <h3 class="text-lg font-bold mb-2 text-white">Neural Agent Knowledge Hub</h3>
+                        <p class="text-slate-400 text-sm mb-6 flex-1">
+                            An enterprise-tier RAG processing cluster implementing structured document extraction, hierarchical token partitioning, and vectorized graph memory mappings.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">FastAPI</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">LangChain</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">Qdrant</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm border-t border-slate-900 pt-4">
+                            <a href="#" class="text-slate-400 hover:text-white flex items-center space-x-1.5 transition"><i class="fa-brands fa-github"></i> <span>Codebase</span></a>
+                            <a href="#" class="text-blue-400 hover:text-blue-300 flex items-center space-x-1.5 transition"><span>Live Demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-2xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-1" data-category="cv-nlp">
+                    <div class="h-48 bg-slate-900 flex items-center justify-center border-b border-slate-800/80 relative">
+                        <i class="fa-solid fa-eye text-5xl text-purple-500/30 group-hover:scale-110 transition duration-300"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-mono text-purple-400 mb-2">CV & NLP</div>
+                        <h3 class="text-lg font-bold mb-2 text-white">Multimodal Pipeline Engine</h3>
+                        <p class="text-slate-400 text-sm mb-6 flex-1">
+                            A dual-branch pipeline integrating vision transformers and sequence language layers to evaluate real-time industrial semantic tracking logs.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">PyTorch</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">OpenCV</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">Streamlit</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm border-t border-slate-900 pt-4">
+                            <a href="#" class="text-slate-400 hover:text-white flex items-center space-x-1.5 transition"><i class="fa-brands fa-github"></i> <span>Codebase</span></a>
+                            <a href="#" class="text-blue-400 hover:text-blue-300 flex items-center space-x-1.5 transition"><span>Live Demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass rounded-2xl overflow-hidden border border-slate-800 flex flex-col group transition-all duration-300 hover:-translate-y-1" data-category="mlops">
+                    <div class="h-48 bg-slate-900 flex items-center justify-center border-b border-slate-800/80 relative">
+                        <i class="fa-solid fa-box-archive text-5xl text-pink-500/30 group-hover:scale-110 transition duration-300"></i>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs font-mono text-pink-400 mb-2">MLOps / Backend</div>
+                        <h3 class="text-lg font-bold mb-2 text-white">Microservice Container Grid</h3>
+                        <p class="text-slate-400 text-sm mb-6 flex-1">
+                            High-concurrency cluster engine featuring integrated model isolation layer boundaries, optimized inference endpoints, and automated Docker orchestration.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 mb-6">
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">Docker</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">FastAPI</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-slate-900 border border-slate-800 text-slate-300">Redis</span>
+                        </div>
+                        <div class="flex justify-between items-center text-sm border-t border-slate-900 pt-4">
+                            <a href="#" class="text-slate-400 hover:text-white flex items-center space-x-1.5 transition"><i class="fa-brands fa-github"></i> <span>Codebase</span></a>
+                            <a href="#" class="text-blue-400 hover:text-blue-300 flex items-center space-x-1.5 transition"><span>Live Demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold tracking-tight mb-4">Professional Timeline</h2>
+                <p class="text-slate-400">Chronological history mapping systems development engineering appointments.</p>
+            </div>
+
+            <div class="relative border-l-2 border-slate-800 ml-4 md:ml-32 dynamic-timeline">
+                <div class="mb-12 relative pl-8 group">
+                    <div class="absolute -left-[9px] top-1.5 bg-blue-500 w-4 h-4 rounded-full border-4 border-slate-950 transition-all group-hover:scale-125"></div>
+                    <div class="absolute -left-36 top-1 hidden md:block text-right w-28 text-xs font-mono text-slate-500">2024 - Present</div>
+                    <div class="glass p-6 rounded-2xl border border-slate-800/60">
+                        <span class="md:hidden inline-block text-xs font-mono text-slate-500 mb-2">2024 - Present</span>
+                        <h3 class="text-lg font-bold text-white">Senior AI/ML Research Engineer</h3>
+                        <div class="text-sm font-medium text-blue-400 mb-3">Enterprise Intelligent Solutions Labs</div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Headed development parameters adjusting local sequence modeling constraints. Implemented vector parsing systems which optimized lookup efficiency metrics across cloud database boundaries.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mb-12 relative pl-8 group">
+                    <div class="absolute -left-[9px] top-1.5 bg-purple-500 w-4 h-4 rounded-full border-4 border-slate-950 transition-all group-hover:scale-125"></div>
+                    <div class="absolute -left-36 top-1 hidden md:block text-right w-28 text-xs font-mono text-slate-500">2022 - 2024</div>
+                    <div class="glass p-6 rounded-2xl border border-slate-800/60">
+                        <span class="md:hidden inline-block text-xs font-mono text-slate-500 mb-2">2022 - 2024</span>
+                        <h3 class="text-lg font-bold text-white">Machine Learning Engineer</h3>
+                        <div class="text-sm font-medium text-purple-400 mb-3">Cognitive Analytics Scale Org</div>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Engineered core algorithmic logic arrays inside microservices. Conducted targeted model tuning steps, boosting inference delivery times on legacy backend servers by 30%.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="credentials" class="py-24 border-t border-slate-900 bg-slate-950/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center space-x-2"><i class="fa-solid fa-graduation-cap text-blue-500"></i> <span>Education</span></h3>
+                    <div class="space-y-4">
+                        <div class="glass p-5 rounded-xl border border-slate-800">
+                            <div class="text-xs font-mono text-slate-500 mb-1">Graduated 2022</div>
+                            <h4 class="font-bold text-sm text-white">M.S. in Computer Science (AI Track)</h4>
+                            <div class="text-xs text-slate-400">Advanced Academic Tech Institute</div>
+                        </div>
+                        <div class="glass p-5 rounded-xl border border-slate-800">
+                            <div class="text-xs font-mono text-slate-500 mb-1">Graduated 2020</div>
+                            <h4 class="font-bold text-sm text-white">B.S. in Software Engineering</h4>
+                            <div class="text-xs text-slate-400">Global Engineering University</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center space-x-2"><i class="fa-solid fa-certificate text-purple-500"></i> <span>Certifications</span></h3>
+                    <div class="space-y-4">
+                        <div class="glass p-5 rounded-xl border border-slate-800 flex items-start space-x-3">
+                            <div class="text-purple-400 text-sm mt-0.5"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white">TensorFlow Developer Certificate</h4>
+                                <div class="text-xs text-slate-500">Google Certification Framework</div>
+                            </div>
+                        </div>
+                        <div class="glass p-5 rounded-xl border border-slate-800 flex items-start space-x-3">
+                            <div class="text-purple-400 text-sm mt-0.5"><i class="fa-solid fa-award"></i></div>
+                            <div>
+                                <h4 class="font-bold text-sm text-white">AWS Certified Machine Learning – Specialty</h4>
+                                <div class="text-xs text-slate-500">Amazon Web Services Engine</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-6 flex items-center space-x-2"><i class="fa-solid fa-trophy text-pink-500"></i> <span>Achievements</span></h3>
+                    <div class="space-y-4">
+                        <div class="glass p-5 rounded-xl border border-slate-800">
+                            <h4 class="font-bold text-sm text-white">1st Place — National Hackathon Challenge</h4>
+                            <p class="text-xs text-slate-400 mt-1">Built a functional disaster response mapping model under strict 48-hour timelines.</p>
+                        </div>
+                        <div class="glass p-5 rounded-xl border border-slate-800">
+                            <h4 class="font-bold text-sm text-white">Open Source Contributor Status</h4>
+                            <p class="text-xs text-slate-400 mt-1">Contributed optimizations into foundational open-source deep matrix parsing code libraries.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 border-t border-slate-900">
+        <div class="max-w-xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold tracking-tight mb-4">Initialize Connection</h2>
+                <p class="text-slate-400">Submit parameters to open synchronous messaging channels.</p>
+            </div>
+
+            <form id="contact-form" onsubmit="handleFormSubmission(event)" class="space-y-6 glass p-8 rounded-2xl border border-slate-800">
+                <div>
+                    <label for="name" class="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Identifier / Name</label>
+                    <input type="text" id="name" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition">
+                </div>
+                <div>
+                    <label for="email" class="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Endpoint / Email Address</label>
+                    <input type="email" id="email" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition">
+                </div>
+                <div>
+                    <label for="message" class="block text-xs font-mono uppercase tracking-wider text-slate-400 mb-2">Payload / Transmission Message</label>
+                    <textarea id="message" rows="4" required class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-blue-500 transition"></textarea>
+                </div>
+                
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition shadow-lg shadow-blue-500/20 cursor-pointer">
+                    Transmit Message Array
+                </button>
+                
+                <div id="form-feedback" class="hidden text-center text-xs font-mono mt-4"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-8 border-t border-slate-900 text-center text-xs text-slate-600 font-mono">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>&copy; 2026 AI/ML Engineering Node. All tracking systems green.</div>
+            <div class="flex space-x-4">
+                <a href="#" class="hover:text-slate-400 transition">Security Rules</a>
+                <a href="#" class="hover:text-slate-400 transition">API Endpoints</a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="fixed bottom-6 right-6 p-3 bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-400 hover:text-white rounded-xl shadow-xl transition-all opacity-0 pointer-events-none z-40 cursor-pointer">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Responsive Navigation Control
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on layout link selection
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Custom Project Filtering System
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const tabs = document.querySelectorAll('.project-tab');
+
+            // Handle Active Button State UI Transitions
+            if (event && event.currentTarget) {
+                tabs.forEach(tab => {
+                    tab.classList.remove('bg-blue-600', 'text-white');
+                    tab.classList.add('text-slate-400', 'hover:text-white');
+                });
+                event.currentTarget.classList.remove('text-slate-400', 'hover:text-white');
+                event.currentTarget.classList.add('bg-blue-600', 'text-white');
+            }
+
+            // Map and filter project items
+            cards.forEach(card => {
+                if (category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Window Metrics Tracking & UI Elements Updating
+        const scrollProgressBar = document.getElementById('scroll-progress');
+        const backToTopBtn = document.getElementById('back-to-top');
+
+        window.addEventListener('scroll', () => {
+            const totalScrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+            if (totalScrollHeight > 0) {
+                const scrolledPercentage = (window.scrollY / totalScrollHeight) * 100;
+                scrollProgressBar.style.width = scrolledPercentage + '%';
+            }
+
+            // Back to top threshold monitoring
+            if (window.scrollY > 400) {
+                backToTopBtn.classList.remove('opacity-0', 'pointer-events-none');
+                backToTopBtn.classList.add('opacity-100');
+            } else {
+                backToTopBtn.classList.remove('opacity-100');
+                backToTopBtn.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Native Async Mimic Form Validation & Processing Handler
+        function handleFormSubmission(event) {
+            event.preventDefault();
+            const feedback = document.getElementById('form-feedback');
+            
+            feedback.classList.remove('hidden', 'text-emerald-400', 'text-rose-400');
+            feedback.classList.add('text-blue-400');
+            feedback.innerText = 'Transmitting data payload tokens...';
+
+            setTimeout(() => {
+                feedback.classList.remove('text-blue-400');
+                feedback.classList.add('text-emerald-400');
+                feedback.innerText = 'Transmission status: 200 OK. Connection established.';
+                document.getElementById('contact-form').reset();
+            }, 1200);
+        }
+    </script>
+</body>
+</html>
